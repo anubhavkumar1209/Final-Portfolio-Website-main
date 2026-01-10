@@ -2,14 +2,10 @@
 
 > A clean, modern, and fully responsive portfolio website for Software Developers.
 
-🔗 **Live Demo:**  
-https://anubhavkumar1209.github.io/
-
 ---
 
 ## 🌐 Website Preview
-
-![preview img](/preview.png)
+https://anubhavraj.netlify.app/
 
 ---
 
