@@ -74,7 +74,7 @@
 <section class="band tube"><div class="wrap">
   <div><h2>YouTube Video Uploader</h2>
   <p class="big">Sign in with Google, add a title, publish. Load-tested with 120+ users and 500+ successful uploads.</p>
-  <ul><li>OAuth tokens stay on the Spring Boot server</li><li>Progress tracking and live form checks</li></ul>
+  <ul><li>Google OAuth sign-in connected to a Spring Boot API</li><li>Title, description and visibility set before publishing</li></ul>
   <p class="stack">Spring Boot, React, Material UI, YouTube Data API</p>
   <p class="links"><a href="https://github.com/anubhavkumar1209/yt-upload-backend">Backend code</a><a href="https://github.com/anubhavkumar1209/yt-upload-frontend">Frontend code</a></p></div>
   <img src="img/uploader.webp" width="1100" height="743" loading="lazy" alt="Upload form with a message saying the video uploaded successfully">
@@ -82,9 +82,9 @@
 
 <section class="band split"><div class="wrap">
   <div><h2>SmartBill Splittr</h2>
-  <p class="big">Split a bill, track who owes what, settle up. Tuned queries cut API response times by 30%.</p>
-  <ul><li>Schema, indexes and joins tuned in MySQL</li><li>Redis caching to take repeat reads off the database</li><li>Reminders, PDF export and spending charts</li></ul>
-  <p class="stack">Java, Spring Boot, React, MySQL, Redis</p>
+  <p class="big">Split a bill, track who owes what, settle up.</p>
+  <ul><li>MySQL queries that total what each member has paid and owes</li><li>JWT login and protected pages</li><li>In-app notifications for groups and settlements</li></ul>
+  <p class="stack">Java, Spring Boot, React, MySQL</p>
   <p class="links"><a href="https://github.com/anubhavkumar1209/fullstack-smartbillspilttr">SmartBill code</a></p></div>
   <img src="img/smartbill.webp" width="1274" height="590" loading="lazy" alt="SmartBill Splittr dashboard with expenses, groups and settlements">
 </div></section>
