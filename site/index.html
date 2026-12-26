@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anubhav Kumar, backend and full-stack developer</title>
+<meta name="description" content="Anubhav Kumar builds backends in Java, Spring Boot and TypeScript: authentication, billing and systems that recover from failure.">
+<meta property="og:title" content="Anubhav Kumar, backend and full-stack developer">
+<meta property="og:description" content="Backends that keep working when something breaks. Cut the line and watch.">
+<meta name="theme-color" content="#a9d0d3">
+<link rel="icon" href="favicon.svg">
+<link rel="preload" href="anek.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Anubhav Kumar","jobTitle":"Backend and full-stack developer","sameAs":["https://github.com/anubhavkumar1209","https://www.linkedin.com/in/anubhavraj687"]}</script>
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+<header class="hero" id="top">
+  <nav class="wrap" aria-label="Main">
+    <a class="name" href="#top">Anubhav Kumar</a>
+    <span><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></span>
+  </nav>
+  <div class="wrap intro">
+    <h1>I build backends that keep working when something breaks.</h1>
+    <p>Java, Spring Boot and TypeScript developer. This line runs on the same rules as a circuit breaker I wrote in Python. Go ahead, cut it.</p>
+  </div>
+  <div class="scene"><svg id="scene" role="img" aria-label="Requests travel along a power line, through a circuit breaker, to a service"></svg><canvas id="rain" aria-hidden="true"></canvas></div>
+  <div class="panel"><div class="wrap">
+    <button id="cut" type="button">Cut the line</button>
+    <p id="status" role="status"><b>Breaker closed.</b> Requests are reaching the service.</p>
+    <dl><div><dt>Delivered</dt><dd id="ok">0</dd></div><div><dt>Failed</dt><dd id="bad">0</dd></div><div><dt>Turned back early</dt><dd id="saved">0</dd></div></dl>
+  </div></div>
+</header>
+
+<main>
+<section id="work" class="wrap">
+  <h2>Work</h2>
+
+  <article class="lead">
+    <div>
+      <h3>RentFlow</h3>
+      <p class="big">Rent collection for PGs and hostels, run over WhatsApp. Owners bill, tenants pay by UPI, and the books stay straight.</p>
+      <p class="stack">TypeScript, Next.js, Fastify, Postgres, Drizzle, Supabase</p>
+      <p><a href="https://github.com/anubhavkumar1209/RentFlow">RentFlow on GitHub</a></p>
+    </div>
+    <div class="decisions">
+      <h4>Three decisions I’d defend</h4>
+      <details open><summary>The database refuses bad links, not just the app</summary><p>Every child row carries its organisation in a composite foreign key. A bed or tenancy can’t point at another owner’s data, even if an access policy has a bug.</p></details>
+      <details><summary>Browsers can read money rows but never write them</summary><p>Each write goes through a service that checks the person’s role first, so nobody can forge a payment from a browser.</p></details>
+      <details><summary>Security tests run the real migrations</summary><p>Row-level security is tested on in-process Postgres using the exact files that ship. No Docker or database service is needed.</p></details>
+    </div>
+  </article>
+
+  <article class="row">
+    <img src="img/auth.webp" width="1100" height="687" loading="lazy" alt="Create account screen with email, Google and GitHub sign-up">
+    <div><h3>Production Auth System</h3>
+    <p>Sign-up, login and role-based access built for 200+ users across several services. Access and refresh tokens live in HTTP-only cookies, with Google and GitHub sign-in alongside.</p>
+    <p class="stack">Java, Spring Boot, Spring Security, OAuth 2.0, MySQL, React</p></div>
+  </article>
+
+  <article class="row">
+    <img src="img/uploader.webp" width="1100" height="632" loading="lazy" alt="Upload form showing a video uploaded successfully">
+    <div><h3>YouTube Video Uploader</h3>
+    <p>Sign in with Google, add a title and visibility, and publish to YouTube. Load-tested with 120+ users and 500+ successful uploads.</p>
+    <p class="stack">Spring Boot, React, Material UI, YouTube Data API</p>
+    <p><a href="https://github.com/anubhavkumar1209/yt-upload-backend">Backend code</a> <a href="https://github.com/anubhavkumar1209/yt-upload-frontend">Frontend code</a></p></div>
+  </article>
+
+  <article class="row">
+    <img src="img/smartbill.webp" width="1100" height="542" loading="lazy" alt="SmartBill Splittr dashboard with groups, expenses and settlements">
+    <div><h3>SmartBill Splittr</h3>
+    <p>Shared expenses for groups: split a bill, track who owes what, settle up. Better indexes and joins made API responses 30% faster, and Redis takes repeat reads off the database.</p>
+    <p class="stack">Java, Spring Boot, React, MySQL, Redis</p>
+    <p><a href="https://github.com/anubhavkumar1209/smartbillsplittr-fullstack">SmartBill code</a></p></div>
+  </article>
+
+  <h3 class="more">Smaller builds</h3>
+  <ul class="small">
+    <li><a href="https://github.com/anubhavkumar1209/ai-call-agent-resilience">AI call agent resilience</a><span>Retries, circuit breakers, health checks and alerts for voice agents. It’s the logic behind the line at the top of this page.</span></li>
+    <li><a href="https://github.com/anubhavkumar1209/Finance-Data-Processing-and-Access-Control-Backend">Finance dashboard backend</a><span>Spring Boot API with viewer, analyst and admin roles, rate limiting and tests for the access rules.</span></li>
+    <li><a href="https://github.com/anubhavkumar1209/GmailToSheets">Gmail to Sheets</a><span>Python script that files unread email into a spreadsheet and never adds the same message twice.</span></li>
+  </ul>
+</section>
+
+<section id="about" class="about"><div class="wrap">
+  <img src="img/anubhav.webp" width="640" height="640" loading="lazy" alt="Illustrated portrait of Anubhav in glasses and a dark hoodie, with a power line behind him">
+  <div>
+    <h2>About</h2>
+    <p class="big">I’m from Nawada, Bihar, and I studied computer science at Chandigarh University. I like the part of software people only notice when it fails: logins, money and queues.</p>
+    <dl class="facts">
+      <div><dt>Every day</dt><dd>Java, Spring Boot, Spring Security, REST APIs, MySQL</dd></div>
+      <div><dt>Often</dt><dd>TypeScript, React, Python, Postgres, Redis, Docker</dd></div>
+      <div><dt>Also</dt><dd>C++, MongoDB, 200+ LeetCode problems solved</dd></div>
+      <div><dt>On campus</dt><dd>Technical core team, Sci-Fi Innovation Club. Contributed to a research paper on face recognition.</dd></div>
+    </dl>
+    <p><a href="Anubhav-Kumar-CV.pdf">Download my CV (PDF)</a></p>
+  </div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h2>Have a backend that needs building?</h2>
+  <p>I’m looking for backend and full-stack roles.</p>
+  <a class="mail" href="mailto:anubhavrajyt@gmail.com">anubhavrajyt@gmail.com</a>
+  <p class="links"><a href="https://github.com/anubhavkumar1209">GitHub</a><a href="https://www.linkedin.com/in/anubhavraj687">LinkedIn</a><a href="#top">Back to the line</a></p>
+</div></footer>
+<script src="scene.js"></script>
+</body></html>
