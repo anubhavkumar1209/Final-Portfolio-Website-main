@@ -9,7 +9,7 @@ a:hover{text-decoration-thickness:3px}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 h1,h2,h3,h4,p,dl,ul{margin:0}
 h1,h2{font-stretch:118%;font-weight:760;line-height:1;letter-spacing:-.025em;text-wrap:balance}
-h1{font-size:clamp(2.35rem,6.600vw,5.25rem);max-width:15ch}
+h1{font-size:clamp(2.35rem,min(6.6vw,10.5svh),5.25rem);max-width:15ch}
 h2{font-size:clamp(2.1rem,5vw,3.5rem)}
 h3{font-size:1.75rem;line-height:1.15;font-weight:700;font-stretch:108%}
 img{display:block;max-width:100%;height:auto}
@@ -22,7 +22,7 @@ nav a{text-decoration:none;padding-block:.5rem}nav a:hover{text-decoration:under
 nav span a{margin-left:1.25rem}.name{font-weight:700}
 .intro{padding-top:clamp(1rem,4vh,3rem)}
 .intro p{max-width:48ch;margin-top:1.25rem;font-size:1.2rem}
-.scene{position:relative;flex:1;min-height:290px;margin-top:.5rem}
+.scene{position:relative;flex:1;min-height:250px;margin-top:.5rem}
 .scene svg,.scene canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .scene canvas{pointer-events:none}
 .scene text{font:600 15px Anek,sans-serif;fill:#fff}
@@ -31,7 +31,7 @@ nav span a{margin-left:1.25rem}.name{font-weight:700}
 #cut{font:700 1.15rem Anek,sans-serif;background:var(--path);color:var(--ink);border:0;padding:.8rem 1.4rem;min-width:11rem;cursor:pointer}
 #cut:hover{background:#efd09a}#cut:active{transform:translateY(2px)}
 #cut:focus-visible{outline-color:#fff}
-#status{line-height:1.35}
+#status{line-height:1.35;min-height:2.7em;display:flow-root;align-content:center}
 .panel dl{display:flex;gap:1.5rem}.panel dt{font-size:.95rem;color:#c9d6d6}.panel dd{margin:0;font-size:1.6rem;font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
 
 #work{padding-block:clamp(4rem,10vw,7.500rem)}
@@ -64,7 +64,7 @@ footer p{margin-top:1rem}
 
 @media(max-width:760px){
  .panel .wrap{grid-template-columns:1fr;gap:.8rem}
- #cut{width:100%}#status{min-height:2.7em}
+ #cut{width:100%}#status{min-height:4.05em}
  .panel dl{justify-content:space-between;gap:.5rem}
  .lead,.row,.about .wrap,.small li{grid-template-columns:1fr}
  .decisions{padding:1.25rem}.lead{padding-bottom:2.5rem}

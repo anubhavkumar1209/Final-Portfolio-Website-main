@@ -91,6 +91,6 @@
   }
   $('cut').addEventListener('click', () => { cut = !cut; paint(performance.now()); });
   new IntersectionObserver(e => { on = e[0].isIntersecting; pulses = []; }).observe(svg);
-  addEventListener('resize', () => { if (svg.clientWidth !== W || svg.clientHeight !== H) { pulses = []; build(); } });
+  new ResizeObserver(() => { if (svg.clientWidth !== W || svg.clientHeight !== H) { pulses = []; build(); } }).observe(svg);
   build(); requestAnimationFrame(frame);
 })();
